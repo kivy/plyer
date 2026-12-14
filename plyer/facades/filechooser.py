@@ -36,7 +36,7 @@ Use threads or you will stop the mainloop if your app has one.
     Added Android implementation for open_file()
     Added ``on_selection`` kwarg for callback function
 
-Supported Plaforms
+Supported Platforms
 ------------------
 Android, iOS, macOS, Linux, Windows
 '''

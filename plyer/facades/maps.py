@@ -43,13 +43,13 @@ class Maps:
 
     def open_by_address(self, address, **kwargs):
         '''
-        Open the specificed location by address in the default Maps API
+        Open the specified location by address in the default Maps API
         '''
         self._open_by_address(address, **kwargs)
 
     def open_by_lat_long(self, latitude, longitude, **kwargs):
         '''
-        Open the specificed location by latitude & longitude coordinates
+        Open the specified location by latitude & longitude coordinates
         in the default Maps API
         '''
         self._open_by_lat_long(latitude, longitude, **kwargs)
