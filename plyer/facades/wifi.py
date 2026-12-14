@@ -39,7 +39,7 @@ parameter and along with other necessary methods for connection
 which depends upon platform to platform.
 
 please visit following files for more details about requirements of
-`paramaters` argument in `connect` method:
+`parameters` argument in `connect` method:
 
     plyer/platforms/win/wifi.py
     plyer/platforms/macosx/wifi.py

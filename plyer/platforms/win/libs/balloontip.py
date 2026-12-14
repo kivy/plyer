@@ -143,7 +143,7 @@ class WindowsBalloonTip:
     def __del__(self):
         '''
         Clean visible parts of the notification object, then free all resources
-        allocated for creating the nofitication Window and icon.
+        allocated for creating the notification Window and icon.
         '''
         self.remove_notify()
         if self._hicon is not None:
@@ -161,7 +161,7 @@ class WindowsBalloonTip:
         Displays a balloon in the systray. Can be called multiple times
         with different parameter values.
         '''
-        # remove previous visible balloon tip nofitication if available
+        # remove previous visible balloon tip notification if available
         self.remove_notify()
 
         # add icon and messages to window

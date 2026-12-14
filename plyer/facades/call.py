@@ -39,7 +39,7 @@ class Call:
         '''
         Make calls using your device.
 
-        :param tel: The reciever
+        :param tel: The receiver
         :type tel: number
         '''
         self._makecall(tel=tel)
