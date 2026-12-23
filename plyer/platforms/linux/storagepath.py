@@ -4,11 +4,10 @@ Linux Storage Path
 '''
 
 from plyer.facades import StoragePath
-from os.path import expanduser, dirname, abspath, join, exists
+from os import environ
+from os.path import expanduser, dirname, abspath, isabs, join, exists
 
 # Default paths for each name
-USER_DIRS = "/.config/user-dirs.dirs"
-
 PATHS = {
     "DESKTOP": "Desktop",
     "DOCUMENTS": "Documents",
@@ -24,7 +23,10 @@ class LinuxStoragePath(StoragePath):
     def _get_from_user_dirs(self, name):
         home_dir = self._get_home_dir()
         default = join(home_dir, PATHS[name])
-        user_dirs = join(home_dir, USER_DIRS)
+        config_home = environ.get("XDG_CONFIG_HOME", "")
+        if not isabs(config_home):
+            config_home = join(home_dir, ".config")
+        user_dirs = join(config_home, "user-dirs.dirs")
         if not exists(user_dirs):
             return default
 
